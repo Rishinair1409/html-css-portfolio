@@ -1,0 +1,173 @@
+/* Base page styles */
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #40514e;
+  background-color: #ffffff;
+}
+
+/* Center whole site */
+.page-container {
+  max-width: 900px;
+  margin: 0 auto;      /* centers horizontally */
+}
+
+/* Fade-in animation */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.section-animate {
+  animation: fade-in-up 0.8s ease-out both;
+}
+
+/* Middle content */
+.middle-container {
+  width: 100%;
+  margin: 50px auto 80px;
+  text-align: left;
+}
+
+/* Profile */
+.profile h2 {
+  color: #11999e;
+  margin-bottom: 10px;
+}
+
+.profile p {
+  width: 90%;
+  max-width: 700px;
+  line-height: 1.6;
+}
+
+/* Separator line */
+hr {
+  border: none;
+  border-top: 5px dotted #eaf6f6;
+  width: 6%;
+  margin: 60px auto;
+}
+
+/* Skills section */
+.skills h2 {
+  color: #11999e;
+  margin-bottom: 40px;
+}
+
+.skill-row {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto 50px;
+  line-height: 1.6;
+  overflow: auto;
+}
+
+.skill-img {
+  width: 25%;
+  max-width: 160px;
+}
+
+.skill-img.left {
+  float: left;
+  margin-right: 30px;
+}
+
+.skill-img.right {
+  float: right;
+  margin-left: 30px;
+}
+
+.skill-text h3 {
+  color: #11999e;
+  margin-top: 0;
+}
+
+/* Contact section */
+.contact-me {
+  text-align: center;
+}
+
+.contact-me h2 {
+  color: #11999e;
+  margin-bottom: 15px;
+}
+
+.contact-me h3 {
+  margin-bottom: 20px;
+}
+
+.contact-message {
+  width: 90%;
+  max-width: 500px;
+  margin: 0 auto 30px;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  background: #11cdd4;
+  background-image: linear-gradient(to right, #11cdd4, #11999e);
+  border-radius: 8px;
+  font-size: 16px;
+  color: #ffffff;
+  padding: 10px 25px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-image: linear-gradient(to right, #30e3cb, #2bc4ad);
+}
+
+/* Footer */
+.bottom-container {
+  width: 100%;
+  background-color: #66bfbf;
+  text-align: center;
+  padding: 40px 0 20px;
+}
+
+.footer-link {
+  color: #11999e;
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-link:hover {
+  color: #eaf6f6;
+}
+
+.copyright {
+  color: #eaf6f6;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .middle-container {
+    margin: 30px auto 60px;
+  }
+
+  .skill-row {
+    text-align: center;
+  }
+
+  .skill-img.left,
+  .skill-img.right {
+    float: none;
+    margin: 0 auto 15px;
+    display: block;
+  }
+
+  .skill-text {
+    text-align: center;
+  }
+}
